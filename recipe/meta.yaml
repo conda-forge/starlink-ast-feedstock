@@ -1,5 +1,5 @@
 {% set name = "starlink-ast" %}
-{% set version = "9.6.0" %}
+{% set version = "9.7.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Starlink/ast/releases/download/v{{ version }}/ast-{{ version }}.tar.gz
-  sha256: 28eb30eee93117ef2ad57b00be82bc49bb3ace79cc6f109c319680330e64aa05
+  sha256: 69a782001a1d05bf6105982c13e45d117ea7fcfd65a18b70ea082f61f04e6ba8
 
 build:
   number: 0
